@@ -1,0 +1,8 @@
+{
+    "app_name": "MyApp",
+    "port": 8080,
+    "debug_mode": true,
+    "timeout_seconds": 30.5,
+    "max_connections": 100,
+    "log_level": "INFO"
+}

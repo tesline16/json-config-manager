@@ -1,0 +1,2 @@
+/usr/bin/ar qc libconfigmanager.a CMakeFiles/configmanager.dir/src/config_manager.cpp.o
+/usr/bin/ranlib libconfigmanager.a

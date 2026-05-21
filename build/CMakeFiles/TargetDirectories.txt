@@ -1,0 +1,4 @@
+/Users/teslinetomy/Downloads/json-config-manager/build/CMakeFiles/configmanager.dir
+/Users/teslinetomy/Downloads/json-config-manager/build/CMakeFiles/demo.dir
+/Users/teslinetomy/Downloads/json-config-manager/build/CMakeFiles/edit_cache.dir
+/Users/teslinetomy/Downloads/json-config-manager/build/CMakeFiles/rebuild_cache.dir
